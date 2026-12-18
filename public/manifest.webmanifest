@@ -1,0 +1,9 @@
+{
+  "name": "GUNJAN",
+  "short_name": "GUNJAN",
+  "description": "GUNJAN — Real-time private and group messaging, HD voice and video calls, and screen sharing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0f766e"
+}

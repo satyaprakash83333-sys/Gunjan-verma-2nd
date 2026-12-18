@@ -1,0 +1,6 @@
+{
+  "name": "Kova — Real-Time Messaging & Calling",
+  "description": "Real-time private and group messaging, HD voice and video calls, screen sharing, and customizable workspaces.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
